@@ -14,7 +14,7 @@ spec:
     targetRevision: main
     # 第3章の途中で ch03-minikube-sealed、第4章で
     # ch04-minikube-monitored、第6章で ch06-eks に変える
-    path: manifests/overlays/ch01-minikube
+    path: manifests/overlays/ch03-minikube-sealed
   destination:
     server: https://kubernetes.default.svc
     namespace: todo-app
