@@ -24,7 +24,7 @@ spec:
       project: default
       source:
         repoURL: >-
-          https://github.com/YOUR_GITHUB_USER/kubernetes-gitops-hands-on-2nd.git
+          https://github.com/hide1080/kubernetes-gitops-hands-on-2nd.git
         targetRevision: main
         path: "manifests/overlays/env-{{.env}}"
       destination:
