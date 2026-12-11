@@ -22,9 +22,9 @@ images:
   - name: todo-api
     newName: >-
       539247483723.dkr.ecr.ap-northeast-1.amazonaws.com/todo-api
-    newTag: f207050eb6c188e227ca458e53c6bbf5d7d4482b
+    newTag: b593a631a1be88dc14fa1d54593d5fa0c629306e
   - name: todo-frontend
     newName: >-
       539247483723.dkr.ecr.ap-northeast-1.amazonaws.com/todo-frontend
-    newTag: f207050eb6c188e227ca458e53c6bbf5d7d4482b
+    newTag: b593a631a1be88dc14fa1d54593d5fa0c629306e
 # #endregion images
